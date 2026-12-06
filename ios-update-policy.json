@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "bundleID": "com.ishiguromasanari.manatee",
-  "revision": 39,
+  "revision": 40,
   "appStore": {
-    "version": "1.0.16",
-    "build": 77
+    "version": "1.0.17",
+    "build": 79
   },
   "testFlight": {
     "version": "1.0.9",
