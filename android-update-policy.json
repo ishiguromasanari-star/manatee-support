@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "com.ishiguromasanari.manatee",
-  "revision": 10,
+  "revision": 11,
   "minimum": {
-    "versionName": "1.0.15",
-    "versionCode": 47
+    "versionName": "1.0.16",
+    "versionCode": 48
   }
 }
